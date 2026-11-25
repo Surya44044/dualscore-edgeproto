@@ -1,0 +1,19 @@
+{
+    "prefix": "rt_h3_dos_s123",
+    "config name": "rt_h3_dos",
+    "unknown_class": "DoS",
+    "model": "Hybrid-Proto-0.75",
+    "knownf1macro": 0.9471888985687147,
+    "AUROC": 0.9976220583399842,
+    "AUPR_Out": 0.8881853245910032,
+    "FPRat95_TPR": 0.01723834652594547,
+    "TPRat1_FPR": 0.8976325547491523,
+    "detection_error": 0.008619173262972735,
+    "falsealarmsper10kat95tpr": 172.38346525945468,
+    "OSCR": 0.9540391203594725,
+    "params_numeric": 15356,
+    "rawweightkb_fp32": 59.984375,
+    "savedmodelsize_kb": 72.67578125,
+    "inferencetime1000samplesseconds": 0.007742062400029681,
+    "notes": "Hybrid Hybrid-Proto-0.75 evaluation"
+}

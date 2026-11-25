@@ -1,0 +1,19 @@
+{
+    "prefix": "rt_h2_recon_s42",
+    "config name": "rt_h2_recon",
+    "unknown_class": "Recon",
+    "model": "Hybrid-Proto-0.75",
+    "knownf1macro": 0.984548791439879,
+    "AUROC": 0.9820661434193544,
+    "AUPR_Out": 0.8867042280007003,
+    "FPRat95_TPR": 0.07592688842688843,
+    "TPRat1_FPR": 0.527129750982962,
+    "detection_error": 0.047072225340573974,
+    "falsealarmsper10kat95tpr": 759.2688842688842,
+    "OSCR": 0.9730208353201473,
+    "params_numeric": 15356,
+    "rawweightkb_fp32": 59.984375,
+    "savedmodelsize_kb": 72.693359375,
+    "inferencetime1000samplesseconds": 0.007666147300005833,
+    "notes": "Hybrid Hybrid-Proto-0.75 evaluation"
+}

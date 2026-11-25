@@ -20,6 +20,12 @@ This guide provides full instructions for reproducing the experimental results r
 ---
 
 ## 🏃 Reproducing Experiments
+> **Note (2026-11-25).** The commands naming ``run_day6_preflight.py`, `run_all_baselines.sh`, `run_all_po.sh`, `run_day6_repeated_seeds.py`` were written for a working tree that was
+> never committed; those entry points do not exist in this repository. The reproducible path is:
+> `src/data/prepare_rtiot2022.py` -> `src/data/make_splits.py` -> `src/training/train_edgeproto.py`
+> -> `src/evaluation/evaluate_edgeproto_hybrid.py` (see `run_rtiot_smoke.sh` for a worked H1 example,
+> and `docs/ciciot2023_results/rtiot_rerun_20261125/README.md` for the RT-IoT replication run).
+
 
 ### 1. Run Preflight Audit
 Verify dataset integrity and feature mapping:

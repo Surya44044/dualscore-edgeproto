@@ -1,0 +1,19 @@
+{
+    "prefix": "rt_h1_arp_spoofing_s2025",
+    "config name": "rt_h1_arp_spoofing",
+    "unknown_class": "ARP_Spoofing",
+    "model": "Hybrid-Proto-0.75",
+    "knownf1macro": 0.9753614686496679,
+    "AUROC": 0.988803783021718,
+    "AUPR_Out": 0.9289089517819589,
+    "FPRat95_TPR": 0.021548733957682968,
+    "TPRat1_FPR": 0.5798709677419355,
+    "detection_error": 0.01295976413458203,
+    "falsealarmsper10kat95tpr": 215.48733957682967,
+    "OSCR": 0.9848750069931633,
+    "params_numeric": 15356,
+    "rawweightkb_fp32": 59.984375,
+    "savedmodelsize_kb": 72.8515625,
+    "inferencetime1000samplesseconds": 0.007709128499982398,
+    "notes": "Hybrid Hybrid-Proto-0.75 evaluation"
+}

@@ -1,0 +1,18 @@
+{
+    "experiment": "rt_h2_recon_s123_base",
+    "model": "EdgeProto (Ours)",
+    "model_family": "prototype",
+    "knownf1macro": 0.9836630061809558,
+    "params_numeric": 3836,
+    "rawweightkb_fp32": 14.984375,
+    "savedmodelsize_kb": 22.5830078125,
+    "inferencetime1000samplesseconds": 0.031891128542682654,
+    "scorewasinverted": false,
+    "notes": "EdgeProto run",
+    "AUROC": 0.9838691827223938,
+    "AUPR_Out": 0.9105288934508005,
+    "FPRat95_TPR": 0.06626819126819126,
+    "falsealarmsper10kat95tpr": 662.6819126819126,
+    "TPRat1_FPR": 0.7445609436435124,
+    "detection_error": 0.04414326994602224
+}

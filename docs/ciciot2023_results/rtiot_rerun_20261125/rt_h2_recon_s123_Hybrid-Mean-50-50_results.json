@@ -1,0 +1,19 @@
+{
+    "prefix": "rt_h2_recon_s123",
+    "config name": "rt_h2_recon",
+    "unknown_class": "Recon",
+    "model": "Hybrid-Mean-50-50",
+    "knownf1macro": 0.9836630061809558,
+    "AUROC": 0.9864348350013488,
+    "AUPR_Out": 0.9522393116279194,
+    "FPRat95_TPR": 0.08333333333333333,
+    "TPRat1_FPR": 0.8600262123197903,
+    "detection_error": 0.050506018797303216,
+    "falsealarmsper10kat95tpr": 833.3333333333333,
+    "OSCR": 0.982717179764198,
+    "params_numeric": 15356,
+    "rawweightkb_fp32": 59.984375,
+    "savedmodelsize_kb": 72.7109375,
+    "inferencetime1000samplesseconds": 0.007750729400004275,
+    "notes": "Hybrid Hybrid-Mean-50-50 evaluation"
+}

@@ -1,0 +1,19 @@
+{
+    "prefix": "rt_h3_dos_s2025",
+    "config name": "rt_h3_dos",
+    "unknown_class": "DoS",
+    "model": "Hybrid-Max",
+    "knownf1macro": 0.9318442485592924,
+    "AUROC": 0.9975768040153908,
+    "AUPR_Out": 0.8881989911424941,
+    "FPRat95_TPR": 0.02058047493403694,
+    "TPRat1_FPR": 0.8976325547491523,
+    "detection_error": 0.01029023746701847,
+    "falsealarmsper10kat95tpr": 205.8047493403694,
+    "OSCR": 0.9441160751033733,
+    "params_numeric": 15356,
+    "rawweightkb_fp32": 59.984375,
+    "savedmodelsize_kb": 72.693359375,
+    "inferencetime1000samplesseconds": 0.0053142145000038,
+    "notes": "Hybrid Hybrid-Max evaluation"
+}

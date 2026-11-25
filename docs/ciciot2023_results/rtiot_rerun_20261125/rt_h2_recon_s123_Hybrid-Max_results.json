@@ -1,0 +1,19 @@
+{
+    "prefix": "rt_h2_recon_s123",
+    "config name": "rt_h2_recon",
+    "unknown_class": "Recon",
+    "model": "Hybrid-Max",
+    "knownf1macro": 0.9836630061809558,
+    "AUROC": 0.9853741999384202,
+    "AUPR_Out": 0.9419717790161742,
+    "FPRat95_TPR": 0.07796257796257797,
+    "TPRat1_FPR": 0.8585845347313237,
+    "detection_error": 0.04999046329321559,
+    "falsealarmsper10kat95tpr": 779.6257796257796,
+    "OSCR": 0.982717179764198,
+    "params_numeric": 15356,
+    "rawweightkb_fp32": 59.984375,
+    "savedmodelsize_kb": 72.7109375,
+    "inferencetime1000samplesseconds": 0.007750729400004275,
+    "notes": "Hybrid Hybrid-Max evaluation"
+}

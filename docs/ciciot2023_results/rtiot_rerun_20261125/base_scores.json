@@ -1,0 +1,74 @@
+[
+ {
+  "prefix": "rt_h1_arp_spoofing_s123",
+  "holdout": "rt_h1_arp_spoofing",
+  "raw": 0.9863063704922068,
+  "zval": 0.9863063704922068,
+  "n_known": 23064,
+  "n_unknown": 7750
+ },
+ {
+  "prefix": "rt_h1_arp_spoofing_s2025",
+  "holdout": "rt_h1_arp_spoofing",
+  "raw": 0.9851789718371321,
+  "zval": 0.9851789718371321,
+  "n_known": 23064,
+  "n_unknown": 7750
+ },
+ {
+  "prefix": "rt_h1_arp_spoofing_s42",
+  "holdout": "rt_h1_arp_spoofing",
+  "raw": 0.9860885446387612,
+  "zval": 0.9860885446387612,
+  "n_known": 23064,
+  "n_unknown": 7750
+ },
+ {
+  "prefix": "rt_h2_recon_s123",
+  "holdout": "rt_h2_recon",
+  "raw": 0.9838691713691714,
+  "zval": 0.9838691713691714,
+  "n_known": 23088,
+  "n_unknown": 7630
+ },
+ {
+  "prefix": "rt_h2_recon_s2025",
+  "holdout": "rt_h2_recon",
+  "raw": 0.9792174638218215,
+  "zval": 0.9792174638218215,
+  "n_known": 23088,
+  "n_unknown": 7630
+ },
+ {
+  "prefix": "rt_h2_recon_s42",
+  "holdout": "rt_h2_recon",
+  "raw": 0.9737421623029421,
+  "zval": 0.9737421623029421,
+  "n_known": 23088,
+  "n_unknown": 7630
+ },
+ {
+  "prefix": "rt_h3_dos_s123",
+  "holdout": "rt_h3_dos",
+  "raw": 0.9824905809431239,
+  "zval": 0.9824905809431239,
+  "n_known": 5685,
+  "n_unknown": 94659
+ },
+ {
+  "prefix": "rt_h3_dos_s2025",
+  "holdout": "rt_h3_dos",
+  "raw": 0.9947961354743109,
+  "zval": 0.9947961354743109,
+  "n_known": 5685,
+  "n_unknown": 94659
+ },
+ {
+  "prefix": "rt_h3_dos_s42",
+  "holdout": "rt_h3_dos",
+  "raw": 0.9616200754598626,
+  "zval": 0.9616200754598626,
+  "n_known": 5685,
+  "n_unknown": 94659
+ }
+]

@@ -1,0 +1,18 @@
+{
+    "experiment": "rt_h1_arp_spoofing_s2025_base",
+    "model": "EdgeProto (Ours)",
+    "model_family": "prototype",
+    "knownf1macro": 0.9753614686496679,
+    "params_numeric": 3836,
+    "rawweightkb_fp32": 14.984375,
+    "savedmodelsize_kb": 22.5830078125,
+    "inferencetime1000samplesseconds": 0.03330965154583653,
+    "scorewasinverted": false,
+    "notes": "EdgeProto run",
+    "AUROC": 0.9851789858234592,
+    "AUPR_Out": 0.9114527499194175,
+    "FPRat95_TPR": 0.022545959070412763,
+    "falsealarmsper10kat95tpr": 225.45959070412763,
+    "TPRat1_FPR": 0.35780645161290325,
+    "detection_error": 0.029071279916753373
+}

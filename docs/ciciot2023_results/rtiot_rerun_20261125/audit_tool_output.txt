@@ -1,0 +1,12 @@
+/home/azureuser/dualscore-edgeproto/src/evaluation/audit_hybrid_metrics.py:173: SyntaxWarning: invalid escape sequence '\_'
+  """
+skip (no model): rt_h1_arp_spoofing
+skip (no model): rt_h1_arp_spoofing
+skip (no model): rt_h1_arp_spoofing
+skip (no model): rt_h1_arp_spoofing
+correctness for rt_h1_arp_spoofing_s123
+Traceback (most recent call last):
+  File "/home/azureuser/dualscore-edgeproto/rtiot_oscr_audit.py", line 56, in <module>
+    oscr_adj = float(compute_oscr(-ka, -ua, cache[pre]))          # direction-corrected variant
+                                  ^^^
+TypeError: bad operand type for unary -: 'list'
