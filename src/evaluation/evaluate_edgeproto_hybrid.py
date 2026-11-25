@@ -16,6 +16,17 @@ from src.evaluation.metrics import calculate_metrics
 from src.evaluation.oscr import compute_oscr
 from src.evaluation.open_set_metrics_extended import binary_open_set_metrics
 
+"""Hybrid (prototype + autoencoder) zero-day evaluation.
+
+    NOTE (metric provenance, added 2026-11-25): oscr_val below is computed ONCE,
+    outside the fusion-rule loop, from the base model"s softmax confidence, and the same
+    number is written into all four rule records. It is therefore a closed-set-confidence
+    OSCR of the EdgeProto head, NOT the OSCR of each fused score. The per-rule value is
+    obtained by re-running src/evaluation/audit_hybrid_metrics.py over the score .npz files
+    (see docs/ciciot2023_results/rtiot_rerun_20261125/ for both variants). Behaviour of this
+    script is deliberately left unchanged so that the published artifacts stay reproducible.
+    """
+
 class SmallAutoencoder(nn.Module):
     def __init__(self, input_dim=48):
         super().__init__()
