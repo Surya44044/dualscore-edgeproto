@@ -1,0 +1,4 @@
+holdout,n_seeds,AUROC_mean,AUROC_std_pop,per_seed,OSCR_mean
+rt_h1_arp_spoofing,3,0.9837,0.0025,0.9817/0.9823/0.9873,
+rt_h2_recon,3,0.9850,0.0025,0.9835/0.9830/0.9885,
+rt_h3_dos,3,0.9561,0.0269,0.9931/0.9455/0.9299,

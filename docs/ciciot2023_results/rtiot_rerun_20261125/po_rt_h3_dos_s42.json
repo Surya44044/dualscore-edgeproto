@@ -1,0 +1,18 @@
+{
+    "experiment": "rt_h3_dos_s42_po",
+    "model": "EdgeProto-PO",
+    "model_family": "prototype",
+    "knownf1macro": 0.9445071107953275,
+    "params_numeric": 3836,
+    "rawweightkb_fp32": 14.984375,
+    "savedmodelsize_kb": 22.9658203125,
+    "inferencetime1000samplesseconds": 0.01783832291709611,
+    "scorewasinverted": false,
+    "notes": "Pseudo-open variant",
+    "AUROC": 0.9298664503126034,
+    "AUPR_Out": 0.9376975375365396,
+    "FPRat95_TPR": 0.08056288478452067,
+    "falsealarmsper10kat95tpr": 805.6288478452067,
+    "TPRat1_FPR": 0.10236744525084777,
+    "detection_error": 0.04204968362901066
+}

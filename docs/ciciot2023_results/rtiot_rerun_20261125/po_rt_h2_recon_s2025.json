@@ -1,0 +1,18 @@
+{
+    "experiment": "rt_h2_recon_s2025_po",
+    "model": "EdgeProto-PO",
+    "model_family": "prototype",
+    "knownf1macro": 0.982560937520069,
+    "params_numeric": 3836,
+    "rawweightkb_fp32": 14.984375,
+    "savedmodelsize_kb": 22.9658203125,
+    "inferencetime1000samplesseconds": 0.017114463814083106,
+    "scorewasinverted": false,
+    "notes": "Pseudo-open variant",
+    "AUROC": 0.9830015467630147,
+    "AUPR_Out": 0.8729432142293861,
+    "FPRat95_TPR": 0.048033610533610535,
+    "falsealarmsper10kat95tpr": 480.33610533610533,
+    "TPRat1_FPR": 0.2258191349934469,
+    "detection_error": 0.03351877119078955
+}
